@@ -1,0 +1,9 @@
+#st-lab-lore,#st-lab-lore-menu button{
+  color:#fff!important;background:#293449!important;border:1px solid #8c9cb3!important;
+  text-shadow:none!important;border-radius:.55rem;padding:.4rem .7rem;min-height:36px;
+}
+#st-lab-lore[disabled]{opacity:.55}
+#st-lab-lore:focus-visible,#st-lab-lore-menu button:focus-visible{outline:2px solid #9cc9ff;outline-offset:2px}
+#st-lab-lore-menu{color:#fff;background:#161e2c;border:1px solid #8c9cb3;border-radius:10px;padding:1rem;width:min(86vw,27rem);box-sizing:border-box;max-height:85dvh;overflow:auto}
+#st-lab-lore-menu::backdrop{background:#0009}
+#st-lab-lore-menu button{display:block;margin:.45rem 0;width:100%;min-height:44px}
